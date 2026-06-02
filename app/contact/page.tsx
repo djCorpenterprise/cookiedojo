@@ -84,7 +84,7 @@ function ContactCard({
   const content = (
     <>
       <p className="eyebrow mb-3">{label}</p>
-      <p className="font-serif text-2xl text-espresso mb-3">{primary}</p>
+      <p className="font-serif text-xl text-espresso mb-3 break-all">{primary}</p>
       <p className="text-espresso/70 text-sm leading-relaxed">{description}</p>
     </>
   );
