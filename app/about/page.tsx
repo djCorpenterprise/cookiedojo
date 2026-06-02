@@ -24,29 +24,30 @@ export default function AboutPage() {
 
           <div className="prose prose-lg max-w-none mt-12 space-y-6 text-espresso/80 leading-relaxed">
             <p className="text-xl">
-              Cookie Dojo was born in St. Johns County, Florida from a simple
-              idea: every treat should feel like a gift — beautifully made,
+              Cookie Dojo was born right here in St. Johns County from a simple
+              belief: every treat should feel like a gift. Beautifully made,
               carefully packaged, and unmistakably handcrafted.
             </p>
             <p>
-              What started as baking for friends and family has grown into a
-              boutique treat studio creating desserts for weddings, corporate
-              gifting, client appreciation, graduations, birthdays, and
-              just-because moments. Every order is made by hand, in small
-              batches, with attention to detail you can taste.
+              What started as baking for friends and family has grown into
+              something we are genuinely proud of. Today we create desserts for
+              weddings, corporate gifting, client appreciation, graduations,
+              birthdays, and all the moments in between. Every single order is
+              made by hand, in small batches, with the kind of attention to
+              detail you can actually taste.
             </p>
             <p>
-              We specialize in custom edible image treats and personalized
-              designs — logo-matched colors, themed packaging, and personalized
-              cards that turn treats into memorable keepsakes. Whether it is a
-              tray of custom cakesicles for a graduation party, a signature
-              candy sushi tray for a birthday, or 10 dozen logo-branded treats
-              for a corporate event, we put as much care into your order as we
-              would if it were for our own family.
+              We have a soft spot for custom edible image treats and
+              personalized designs. Logo-matched colors, themed packaging,
+              handwritten notes. The kind of touches that turn a treat into a
+              keepsake. Whether you need a tray of cakesicles for a graduation
+              party, a candy sushi tray for a birthday, or a hundred branded
+              treats for a corporate event, we bring the same care to your
+              order that we would bring to our own family&apos;s table.
             </p>
             <p>
-              Because at the end of the day, that is what this is — family
-              recipes, family care, shared with yours.
+              Because that is exactly what this is. Family recipes. Family
+              care. Shared with yours.
             </p>
           </div>
 
