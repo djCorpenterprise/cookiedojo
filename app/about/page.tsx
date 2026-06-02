@@ -65,15 +65,15 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-3 gap-10 text-center">
             <Value
               title="Handmade"
-              body="Every order made in small batches, to order. No factory shortcuts."
+              body="Every treat is made fresh for your order. Small batches, real ingredients, and no shortcuts. Ever."
             />
             <Value
               title="Personal"
-              body="Your event, your colors, your brand — we tailor every detail to you."
+              body="Your colors, your theme, your vision. We take the time to get every detail right so it feels like it was made just for you."
             />
             <Value
               title="Local"
-              body="Proudly made in St. Johns County, FL. Local pickup available by appointment."
+              body="We are proud to be rooted in St. Johns County. Every order is available for local pickup by appointment."
             />
           </div>
         </div>
