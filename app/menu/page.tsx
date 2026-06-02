@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Menu | Cookie Dojo',
   description:
-    'Boutique treat pricing from Cookie Dojo — dipped treats, chocolate-dipped strawberries, coconut macaroons, candy sushi, and custom upgrades.',
+    'Cookie Dojo boutique treat pricing — party packages, dipped treat sets, candy sushi trays, cakesicles, and custom upgrades. St. Johns County, FL 32259.',
 };
 
 export default function MenuPage() {
@@ -15,15 +15,15 @@ export default function MenuPage() {
         <div className="max-w-content mx-auto px-6 md:px-10 text-center">
           <p className="eyebrow mb-4">Our Menu</p>
           <h1 className="font-serif text-5xl md:text-6xl text-espresso">
-            Boutique Treat Pricing
+            Party Packages &amp; Pricing
           </h1>
           <div className="divider-ornament mt-6">
             <div className="diamond" />
           </div>
           <p className="mt-6 max-w-xl mx-auto text-espresso/70 leading-relaxed">
             Final pricing may vary for custom design requests, specialty
-            packaging, rush turnaround, or delivery. Ready to order? Request a
-            quote below.
+            packaging, or rush turnaround. Local pickup available by appointment
+            in St. Johns County, FL 32259. Ready to order? Request a quote below.
           </p>
         </div>
       </section>
@@ -33,7 +33,7 @@ export default function MenuPage() {
           <div className="relative w-full shadow-[0_30px_60px_-20px_rgba(61,40,23,0.25)]">
             <Image
               src="/images/menu-printed.jpg"
-              alt="Cookie Dojo Boutique Treat Pricing menu"
+              alt="Cookie Dojo Party Packages and Pricing menu"
               width={1130}
               height={1412}
               className="w-full h-auto"
@@ -49,7 +49,7 @@ export default function MenuPage() {
             Ready to place an order?
           </h2>
           <p className="mt-4 text-cream/75 max-w-xl mx-auto">
-            Tell us what you&apos;re thinking and we&apos;ll send a full quote.
+            Tell us what you are thinking and we will send a full quote.
           </p>
           <div className="mt-8">
             <Link

@@ -5,13 +5,13 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Corporate Services | Cookie Dojo',
   description:
-    'Custom branded desserts, client gifting, holiday gifting, and corporate events from Cookie Dojo. Logo and color matching, personalized thank-you cards, 25-mile delivery radius.',
+    'Custom branded desserts, client gifting, edible image treats, and corporate events from Cookie Dojo in St. Johns County, FL. Logo and color matching, personalized thank-you cards.',
 };
 
 export default function CorporatePage() {
   return (
     <>
-      {/* Hero with photo */}
+      {/* Hero */}
       <section className="bg-cream-light pt-16 md:pt-24 pb-20">
         <div className="max-w-content mx-auto px-6 md:px-10">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -29,6 +29,9 @@ export default function CorporatePage() {
                 holiday gifting campaign unforgettable. We create custom treats
                 matched to your brand, with personalized thank-you cards included.
               </p>
+              <p className="mt-3 text-sm text-espresso/60 tracking-wide uppercase">
+                St. Johns County, FL — Local Pickup by Appointment
+              </p>
               <div className="mt-10 flex flex-col sm:flex-row gap-4">
                 <Link href="/quote" className="btn-primary">
                   Request a Corporate Quote
@@ -40,8 +43,8 @@ export default function CorporatePage() {
             </div>
             <div className="relative aspect-[4/5] lg:h-[620px] lg:aspect-auto shadow-[0_30px_60px_-20px_rgba(61,40,23,0.25)]">
               <Image
-                src="/images/gift-box-pink.jpg"
-                alt="Custom themed gift box with ribbon, dipped treats, and branded desserts"
+                src="/images/corporate-oreos.jpg"
+                alt="Custom dipped Oreos in corporate brand colors"
                 fill
                 priority
                 className="object-cover"
@@ -52,8 +55,62 @@ export default function CorporatePage() {
         </div>
       </section>
 
-      {/* What's Included */}
+      {/* Edible Image Section */}
       <section className="bg-cream py-20 md:py-24">
+        <div className="max-w-content mx-auto px-6 md:px-10">
+          <div className="text-center max-w-2xl mx-auto mb-16">
+            <p className="eyebrow mb-4">Our Specialty</p>
+            <h2 className="font-serif text-4xl md:text-5xl text-espresso leading-tight">
+              Custom edible image treats.
+            </h2>
+            <div className="divider-ornament mt-6">
+              <div className="diamond" />
+            </div>
+            <p className="mt-6 text-espresso/70 leading-relaxed">
+              We print your logo, photo, or custom design directly onto food-safe
+              edible images and apply them to cakesicles, dipped Oreos, rice
+              krispy treats, and more. Perfect for corporate branding, employee
+              recognition, client appreciation, and special events.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            {[
+              { title: 'Company Logos', desc: 'Brand-matched colors and logo-printed edible images on your choice of treats.' },
+              { title: 'Employee Recognition', desc: 'Personalized treats for employee awards, milestones, and appreciation gifts.' },
+              { title: 'Client Appreciation', desc: 'Memorable gifting that leaves a lasting impression on your best clients.' },
+              { title: 'Corporate Events', desc: 'Themed dessert trays for conferences, trade shows, launches, and retreats.' },
+            ].map(({ title, desc }) => (
+              <div key={title} className="bg-cream-light border border-espresso/10 p-6">
+                <span className="text-sage text-xl">◆</span>
+                <h3 className="font-serif text-xl text-espresso mt-3 mb-2">{title}</h3>
+                <p className="text-espresso/70 text-sm leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            <ThemedShot
+              image="/images/edible-image-cakesicles.jpg"
+              alt="Cakesicles with personalized edible image photo frames"
+              caption="Edible Image Cakesicles"
+            />
+            <ThemedShot
+              image="/images/floral-oreos.jpg"
+              alt="Floral edible image dipped Oreos"
+              caption="Edible Image Oreos"
+            />
+            <ThemedShot
+              image="/images/graduation-rk-pops.jpg"
+              alt="Custom edible image rice krispy treats"
+              caption="Edible Image Rice Krispy Treats"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* What's Included */}
+      <section className="bg-cream-light py-20 md:py-24">
         <div className="max-w-content mx-auto px-6 md:px-10">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <p className="eyebrow mb-4">What&apos;s Included</p>
@@ -69,58 +126,29 @@ export default function CorporatePage() {
             <Feature
               number="01"
               title="Logo &amp; Color Matching"
-              body="Brand-matched colors and logo-printed edible images on cookies, cake pops, and crispy treats."
+              body="Brand-matched colors and logo-printed edible images on cookies, cakesicles, and dipped treats."
             />
             <Feature
               number="02"
+              title="Design Approval Included"
+              body="You receive a personalized design approval board before production begins — review every detail with confidence."
+            />
+            <Feature
+              number="03"
               title="Personalized Cards"
               body="Thank-you cards or personalized notes included with every corporate order — perfect for client gifting."
             />
             <Feature
-              number="03"
+              number="04"
               title="Premium Packaging"
               body="Themed gift boxes, individually wrapped treats, and presentation-ready trays for events."
-            />
-            <Feature
-              number="04"
-              title="Local Delivery"
-              body="Delivered within 25 miles of Jacksonville. Delivery fee quoted by mileage at the time of order."
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* Themed showcase */}
-      <section className="bg-cream-light py-20">
-        <div className="max-w-content mx-auto px-6 md:px-10">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <p className="eyebrow mb-4">Color-Matched in Action</p>
-            <h2 className="font-serif text-4xl text-espresso leading-tight">
-              Your brand, in edible form.
-            </h2>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6">
-            <ThemedShot
-              image="/images/gift-box-pink.jpg"
-              alt="Pink themed gift box with variety of treats"
-              caption="Soft pinks &amp; florals"
-            />
-            <ThemedShot
-              image="/images/cake-pops-green.jpg"
-              alt="Green themed gift box with cake pops"
-              caption="Rich greens &amp; golds"
-            />
-            <ThemedShot
-              image="/images/cake-pops-blue.jpg"
-              alt="Blue themed cake pops and dipped treats"
-              caption="Electric blues"
             />
           </div>
         </div>
       </section>
 
       {/* Perfect For */}
-      <section className="bg-cream-light py-20 md:py-24">
+      <section className="bg-cream py-20 md:py-24">
         <div className="max-w-content mx-auto px-6 md:px-10">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <p className="eyebrow mb-4">Perfect For</p>
@@ -134,35 +162,35 @@ export default function CorporatePage() {
               'Client appreciation gifts',
               'Employee recognition',
               'Holiday gifting campaigns',
-              'Office parties &amp; events',
-              'Conference &amp; trade show giveaways',
+              'Office parties and events',
+              'Conference and trade show giveaways',
               'Real estate closing gifts',
-              'Wedding &amp; bridal showers',
+              'Graduation celebrations',
+              'Weddings and bridal showers',
               'Corporate retreats',
               'Product launches',
+              'Birthday celebrations',
+              'Special events',
             ].map((item) => (
               <div
                 key={item}
-                className="bg-cream border border-espresso/10 px-6 py-5 flex items-center gap-3"
+                className="bg-cream-light border border-espresso/10 px-6 py-5 flex items-center gap-3"
               >
                 <span className="text-sage text-xl">◆</span>
-                <span
-                  className="text-espresso"
-                  dangerouslySetInnerHTML={{ __html: item }}
-                />
+                <span className="text-espresso">{item}</span>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Ordering Terms */}
-      <section className="bg-cream py-20 md:py-24">
+      {/* How It Works */}
+      <section className="bg-cream-light py-20 md:py-24">
         <div className="max-w-3xl mx-auto px-6 md:px-10">
           <div className="text-center mb-12">
             <p className="eyebrow mb-4">How It Works</p>
             <h2 className="font-serif text-4xl md:text-5xl text-espresso leading-tight">
-              Ordering &amp; Payment.
+              Ordering and Payment.
             </h2>
             <div className="divider-ornament mt-6">
               <div className="diamond" />
@@ -170,56 +198,37 @@ export default function CorporatePage() {
           </div>
 
           <ol className="space-y-6">
-            <Step
-              number="1"
-              title="Submit a Quote Request"
-              body="Tell us about your event, what you&apos;re thinking, and when you need it. The more detail, the better."
-            />
-            <Step
-              number="2"
-              title="Receive a Custom Quote"
-              body="We&apos;ll review your request and send a detailed quote, usually within 24–48 hours."
-            />
-            <Step
-              number="3"
-              title="Pay Your Stripe Invoice"
-              body="Once you approve the quote, you&apos;ll receive a Stripe invoice via email. Your order is confirmed as soon as payment is received."
-            />
-            <Step
-              number="4"
-              title="We Get to Work"
-              body="Your order is prepared by hand and delivered on the date you specified — fresh, branded, and ready to impress."
-            />
+            <Step number="1" title="Submit a Quote Request" body="Tell us about your event, what you are thinking, and when you need it. The more detail, the better." />
+            <Step number="2" title="Review Your Design Approval" body="You will receive a personalized design mockup to review and approve before a single treat is made." />
+            <Step number="3" title="Receive a Custom Quote" body="We will review your request and send a detailed quote, usually within 24 to 48 hours." />
+            <Step number="4" title="Confirm and Pay" body="Once you approve the quote, confirm your order with a deposit. Your order is confirmed as soon as payment is received." />
+            <Step number="5" title="Pickup Your Order" body="Your order is prepared by hand and ready for pickup in St. Johns County by appointment — fresh, branded, and ready to impress." />
           </ol>
 
           {/* Policies */}
-          <div className="mt-14 bg-cream-light border border-sage/30 p-8">
+          <div className="mt-14 bg-cream border border-sage/30 p-8">
             <h3 className="eyebrow !text-sage-dark mb-4">Please Note</h3>
             <ul className="space-y-3 text-espresso/80 text-sm leading-relaxed">
               <li>
                 <strong className="text-espresso">Minimum lead time:</strong>{' '}
-                Corporate, wedding, and large event orders require a minimum of
-                10 days&apos; notice.
+                2-week notice recommended for corporate and large event orders.
               </li>
               <li>
                 <strong className="text-espresso">Minimum order:</strong> 2
                 dozen minimum for corporate and event orders.
               </li>
               <li>
-                <strong className="text-espresso">Payment in advance:</strong>{' '}
-                All custom and large orders require full payment in advance via
-                Stripe invoice. Your order is not confirmed until payment is
-                received.
+                <strong className="text-espresso">Deposit required:</strong>{' '}
+                50% deposit required to book. Final payment due at pickup.
               </li>
               <li>
-                <strong className="text-espresso">Delivery radius:</strong>{' '}
-                Delivery available within 25 miles of Jacksonville, FL.
-                Delivery fee quoted by mileage.
+                <strong className="text-espresso">Pickup only:</strong>{' '}
+                Local pickup available by appointment in St. Johns County, FL 32259.
               </li>
               <li>
                 <strong className="text-espresso">Rush orders:</strong>{' '}
                 Orders needed in under 10 days may be accepted at our discretion
-                with a rush fee of $20 to $35.
+                with a rush fee.
               </li>
             </ul>
           </div>
@@ -233,7 +242,7 @@ export default function CorporatePage() {
             Let&apos;s create something memorable.
           </h2>
           <p className="mt-6 text-cream/75 max-w-xl mx-auto">
-            Share your vision with us and we&apos;ll put together a custom quote.
+            Share your vision with us and we will put together a custom quote.
           </p>
           <div className="mt-10">
             <Link
@@ -249,15 +258,7 @@ export default function CorporatePage() {
   );
 }
 
-function Feature({
-  number,
-  title,
-  body,
-}: {
-  number: string;
-  title: string;
-  body: string;
-}) {
+function Feature({ number, title, body }: { number: string; title: string; body: string }) {
   return (
     <div>
       <p className="eyebrow !text-rose mb-3">{number}</p>
@@ -271,15 +272,7 @@ function Feature({
   );
 }
 
-function ThemedShot({
-  image,
-  alt,
-  caption,
-}: {
-  image: string;
-  alt: string;
-  caption: string;
-}) {
+function ThemedShot({ image, alt, caption }: { image: string; alt: string; caption: string }) {
   return (
     <div>
       <div className="relative aspect-[4/5] overflow-hidden bg-cream-dark">
@@ -291,23 +284,12 @@ function ThemedShot({
           className="object-cover"
         />
       </div>
-      <p
-        className="mt-4 text-center eyebrow !text-rose"
-        dangerouslySetInnerHTML={{ __html: caption }}
-      />
+      <p className="mt-4 text-center eyebrow !text-rose">{caption}</p>
     </div>
   );
 }
 
-function Step({
-  number,
-  title,
-  body,
-}: {
-  number: string;
-  title: string;
-  body: string;
-}) {
+function Step({ number, title, body }: { number: string; title: string; body: string }) {
   return (
     <li className="flex gap-5">
       <div className="flex-shrink-0 w-12 h-12 rounded-full bg-sage text-cream-light flex items-center justify-center font-serif text-xl">
@@ -315,10 +297,7 @@ function Step({
       </div>
       <div className="pt-1">
         <h3 className="font-serif text-xl text-espresso mb-2">{title}</h3>
-        <p
-          className="text-espresso/70 leading-relaxed"
-          dangerouslySetInnerHTML={{ __html: body }}
-        />
+        <p className="text-espresso/70 leading-relaxed">{body}</p>
       </div>
     </li>
   );

@@ -5,7 +5,9 @@ import { useState } from 'react';
 
 const navLinks = [
   { href: '/menu', label: 'Menu' },
+  { href: '/gallery', label: 'Gallery' },
   { href: '/corporate', label: 'Corporate' },
+  { href: '/faq', label: 'FAQ' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ];
@@ -17,7 +19,6 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 bg-cream-light/95 backdrop-blur border-b border-espresso/10">
       <div className="max-w-content mx-auto px-6 md:px-10">
         <div className="flex items-center justify-between h-20">
-          {/* Logo */}
           <Link
             href="/"
             className="flex items-center gap-3 group"
@@ -29,8 +30,7 @@ export default function Navbar() {
             </span>
           </Link>
 
-          {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -48,21 +48,12 @@ export default function Navbar() {
             </Link>
           </nav>
 
-          {/* Mobile toggle */}
           <button
             className="md:hidden p-2 text-espresso"
             onClick={() => setOpen(!open)}
             aria-label="Toggle menu"
           >
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-            >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
               {open ? (
                 <>
                   <line x1="18" y1="6" x2="6" y2="18" />
@@ -79,7 +70,6 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Mobile nav */}
         {open && (
           <nav className="md:hidden py-4 border-t border-espresso/10 flex flex-col gap-1">
             {navLinks.map((link) => (
@@ -108,40 +98,14 @@ export default function Navbar() {
 
 export function DojoMark({ size = 40 }: { size?: number }) {
   return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 48 48"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-    >
+    <svg width={size} height={size} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
       <circle cx="24" cy="24" r="23" fill="#7A8F5A" />
-      {/* Bamboo stalk */}
-      <path
-        d="M24 12 L24 36"
-        stroke="#F5EFE0"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-      {/* Nodes */}
+      <path d="M24 12 L24 36" stroke="#F5EFE0" strokeWidth="1.5" strokeLinecap="round" />
       <line x1="20" y1="18" x2="28" y2="18" stroke="#F5EFE0" strokeWidth="1.5" strokeLinecap="round" />
       <line x1="20" y1="24" x2="28" y2="24" stroke="#F5EFE0" strokeWidth="1.5" strokeLinecap="round" />
       <line x1="20" y1="30" x2="28" y2="30" stroke="#F5EFE0" strokeWidth="1.5" strokeLinecap="round" />
-      {/* Leaves */}
-      <path
-        d="M24 14 Q30 12 32 16"
-        stroke="#F5EFE0"
-        strokeWidth="1.2"
-        fill="none"
-        strokeLinecap="round"
-      />
-      <path
-        d="M24 20 Q18 18 16 22"
-        stroke="#F5EFE0"
-        strokeWidth="1.2"
-        fill="none"
-        strokeLinecap="round"
-      />
+      <path d="M24 14 Q30 12 32 16" stroke="#F5EFE0" strokeWidth="1.2" fill="none" strokeLinecap="round" />
+      <path d="M24 20 Q18 18 16 22" stroke="#F5EFE0" strokeWidth="1.2" fill="none" strokeLinecap="round" />
     </svg>
   );
 }

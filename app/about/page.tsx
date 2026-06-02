@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'About | Cookie Dojo',
   description:
-    'Cookie Dojo is a boutique treat studio in Jacksonville, Florida, handcrafting desserts for events, corporate gifting, and custom occasions.',
+    'Cookie Dojo is a boutique treat studio in St. Johns County, Florida, handcrafting custom edible image desserts for graduations, corporate events, and special celebrations.',
 };
 
 export default function AboutPage() {
@@ -24,28 +24,28 @@ export default function AboutPage() {
 
           <div className="prose prose-lg max-w-none mt-12 space-y-6 text-espresso/80 leading-relaxed">
             <p className="text-xl">
-              Cookie Dojo was born in Jacksonville, Florida from a simple idea:
-              every treat should feel like a gift — beautifully made, carefully
-              packaged, and unmistakably handcrafted.
+              Cookie Dojo was born in St. Johns County, Florida from a simple
+              idea: every treat should feel like a gift — beautifully made,
+              carefully packaged, and unmistakably handcrafted.
             </p>
             <p>
               What started as baking for friends and family has grown into a
               boutique treat studio creating desserts for weddings, corporate
-              gifting, client appreciation, birthdays, and just-because moments.
-              Every order is made by hand, in small batches, with attention to
-              detail you can taste.
+              gifting, client appreciation, graduations, birthdays, and
+              just-because moments. Every order is made by hand, in small
+              batches, with attention to detail you can taste.
             </p>
             <p>
-              We specialize in custom branded desserts — logo-matched colors,
-              themed packaging, and personalized cards that turn treats into
-              memorable keepsakes. Whether it&apos;s a tray of chocolate-dipped
-              strawberries for a client meeting, a signature candy sushi tray
-              for a birthday, or 10 dozen logo cookies for a conference,
-              we&apos;ll put as much care into your order as we would if it
-              were for our own family.
+              We specialize in custom edible image treats and personalized
+              designs — logo-matched colors, themed packaging, and personalized
+              cards that turn treats into memorable keepsakes. Whether it is a
+              tray of custom cakesicles for a graduation party, a signature
+              candy sushi tray for a birthday, or 10 dozen logo-branded treats
+              for a corporate event, we put as much care into your order as we
+              would if it were for our own family.
             </p>
             <p>
-              Because at the end of the day, that&apos;s what this is — family
+              Because at the end of the day, that is what this is — family
               recipes, family care, shared with yours.
             </p>
           </div>
@@ -72,7 +72,7 @@ export default function AboutPage() {
             />
             <Value
               title="Local"
-              body="Proudly made in Jacksonville, delivered within 25 miles."
+              body="Proudly made in St. Johns County, FL. Local pickup available by appointment."
             />
           </div>
         </div>

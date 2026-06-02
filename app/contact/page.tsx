@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Contact | Cookie Dojo',
   description:
-    'Get in touch with Cookie Dojo — boutique handcrafted treats in Jacksonville, Florida.',
+    'Get in touch with Cookie Dojo — boutique handcrafted treats in St. Johns County, Florida 32259.',
 };
 
 export default function ContactPage() {
@@ -21,7 +21,7 @@ export default function ContactPage() {
               <div className="diamond" />
             </div>
             <p className="mt-6 text-espresso/70 leading-relaxed">
-              Got a question, an idea, or just want to say hi? We&apos;d love to
+              Got a question, an idea, or just want to say hi? We would love to
               hear from you. For orders and quote requests, please use the
               quote form so we can capture all the details.
             </p>
@@ -31,28 +31,34 @@ export default function ContactPage() {
 
       <section className="bg-cream py-16">
         <div className="max-w-content mx-auto px-6 md:px-10">
-          <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
             <ContactCard
               label="Email"
               primary="cookiedojojax@gmail.com"
               href="mailto:cookiedojojax@gmail.com"
-              description="Best way to reach us. We respond within 24–48 hours."
+              description="Best way to reach us. We respond within 24 to 48 hours."
             />
             <ContactCard
-              label="Service Area"
-              primary="Jacksonville, FL"
-              description="Delivery available within 25 miles. Pickup available by appointment."
+              label="Location"
+              primary="St. Johns County, FL 32259"
+              description="Local pickup available by appointment."
+            />
+            <ContactCard
+              label="Follow Along"
+              primary="Cookie Dojo"
+              href="https://www.facebook.com/cookiedojo"
+              description="Find us on Facebook for photos, updates, and seasonal specials."
             />
           </div>
 
-          <div className="mt-10 max-w-3xl mx-auto bg-cream-light border border-sage/30 p-8 text-center">
+          <div className="mt-10 max-w-4xl mx-auto bg-cream-light border border-sage/30 p-8 text-center">
             <h2 className="font-serif text-2xl text-espresso mb-3">
               Placing an order?
             </h2>
             <p className="text-espresso/70 mb-6 max-w-lg mx-auto">
               Use our quote form so we can capture your event date, items,
-              colors, and any custom details. You&apos;ll hear back from Betty
-              within 24–48 hours.
+              colors, and any custom details. You will hear back from Betty
+              within 24 to 48 hours.
             </p>
             <Link href="/quote" className="btn-primary">
               Request a Quote
@@ -86,7 +92,7 @@ function ContactCard({
   return (
     <div className="bg-cream-light border border-espresso/10 p-8 hover:border-sage transition-colors">
       {href ? (
-        <a href={href} className="block">
+        <a href={href} target={href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer" className="block">
           {content}
         </a>
       ) : (

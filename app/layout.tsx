@@ -17,23 +17,25 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Cookie Dojo | Boutique Handcrafted Treats — Jacksonville, FL',
+  title: 'Cookie Dojo | Boutique Custom Treats — St. Johns County, FL',
   description:
-    'Cookie Dojo creates boutique handcrafted treats in Jacksonville, FL. Chocolate-dipped strawberries, cookies, rice crispy treats, candy sushi, and custom branded desserts for corporate gifting, weddings, and events.',
+    'Cookie Dojo creates boutique handcrafted treats in St. Johns County, FL 32259. Custom edible image treats, cakesicles, dipped Oreos, rice crispy treats, candy sushi, and corporate gifting. Local pickup available by appointment.',
   keywords: [
     'cookie dojo',
-    'jacksonville bakery',
-    'custom cookies',
-    'chocolate covered strawberries jacksonville',
-    'corporate gifting jacksonville',
-    'wedding desserts jacksonville',
+    'st johns county bakery',
+    'custom edible image treats',
+    'custom cookies st johns',
+    'corporate gifting st johns',
+    'graduation treats florida',
     'rice crispy treats',
     'candy sushi',
+    'cakesicles',
+    'boutique treats 32259',
   ],
   openGraph: {
-    title: 'Cookie Dojo — Boutique Handcrafted Treats',
+    title: 'Cookie Dojo — Boutique Custom Treats',
     description:
-      'Handcrafted boutique treats, corporate gifting, and custom branded desserts from Jacksonville, FL.',
+      'Handcrafted boutique treats, corporate gifting, and custom edible image desserts from St. Johns County, FL 32259.',
     type: 'website',
     locale: 'en_US',
   },
