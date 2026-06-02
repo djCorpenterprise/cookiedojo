@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { DojoMark } from './Navbar';
+import Image from 'next/image';
 
 export default function Footer() {
   return (
@@ -9,7 +9,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-2">
             <div className="flex items-center gap-3 mb-4">
-              <DojoMark size={36} />
+              <Image src="/images/cookie-dojo-logo.png" alt="Cookie Dojo logo" width={44} height={44} className="rounded-full" />
               <span className="font-serif text-2xl tracking-wide">
                 Cookie Dojo
               </span>

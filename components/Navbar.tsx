@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 
 import Link from 'next/link';
 import { useState } from 'react';
@@ -24,7 +25,7 @@ export default function Navbar() {
             className="flex items-center gap-3 group"
             onClick={() => setOpen(false)}
           >
-            <DojoMark />
+            <Image src="/images/cookie-dojo-logo.png" alt="Cookie Dojo logo" width={48} height={48} className="rounded-full" />
             <span className="font-serif text-2xl tracking-wide text-espresso group-hover:text-sage-dark transition-colors">
               Cookie Dojo
             </span>
