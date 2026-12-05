@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { boxes, packages, treats, upgrades as catalogUpgrades } from '@/lib/pricing';
 
 type ItemSelection = {
   name: string;
@@ -9,14 +10,11 @@ type ItemSelection = {
 };
 
 const MENU_ITEMS = [
-  'Dipped Pretzel Rods',
-  'Dipped Oreo Cookies',
-  'Dipped Rice Crispy Treats',
-  "Baker's Choice Variety Box",
-  'Chocolate-Dipped Strawberries',
-  'Coconut Macaroons',
-  'Candy Sushi Tray — Standard',
-  'Candy Sushi Tray — Deluxe',
+  ...treats.map(item => item.name),
+  ...packages.map(item => `${item.name} party package`),
+  boxes[0].name,
+  'Candy sushi tray: standard',
+  'Candy sushi tray: deluxe',
   'Custom / Other',
 ];
 
@@ -34,14 +32,7 @@ const EVENT_TYPES = [
   'Other',
 ];
 
-const UPGRADES = [
-  'Individually wrapped (+$6 per dozen)',
-  'Premium gift box / themed packaging (+$8–$15)',
-  'Custom colors or theme work (+$10–$20)',
-  'Edible image / logo work (+$12 and up)',
-  'Rush order (+$20–$35)',
-  'Personalized thank-you cards (included for corporate)',
-];
+const UPGRADES = catalogUpgrades.map(item => `${item.name} (${item.price})`);
 
 export default function QuoteForm() {
   const [items, setItems] = useState<ItemSelection[]>([

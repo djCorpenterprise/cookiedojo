@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import Image from 'next/image';
+import { boxes, packages, treats, upgrades } from '@/lib/pricing';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -29,17 +29,75 @@ export default function MenuPage() {
       </section>
 
       <section className="bg-cream py-16 md:py-20">
-        <div className="max-w-3xl mx-auto px-6 md:px-10">
-          <div className="relative w-full shadow-[0_30px_60px_-20px_rgba(61,40,23,0.25)]">
-            <Image
-              src="/images/menu-printed.jpg"
-              alt="Cookie Dojo Party Packages and Pricing menu"
-              width={1130}
-              height={1412}
-              className="w-full h-auto"
-              priority
-            />
-          </div>
+        <div className="max-w-5xl mx-auto px-4 sm:px-8 space-y-14">
+          <section aria-labelledby="a-la-carte">
+            <h2 id="a-la-carte" className="font-serif text-3xl text-espresso mb-4">À la carte treats</h2>
+            <table className="w-full border-collapse bg-cream-light text-espresso text-xs sm:text-base">
+              <thead className="bg-cream-dark text-left">
+                <tr>
+                  <th scope="col" className="p-2 sm:p-4">Treat</th>
+                  <th scope="col" className="p-2 sm:p-4">Each</th>
+                  <th scope="col" className="p-2 sm:p-4">Half dozen</th>
+                  <th scope="col" className="p-2 sm:p-4">Dozen</th>
+                </tr>
+              </thead>
+              <tbody>
+                {treats.map(treat => (
+                  <tr key={treat.name} className="border-b border-espresso/15">
+                    <th scope="row" className="p-2 sm:p-4 text-left font-medium">{treat.name}</th>
+                    <td className="p-2 sm:p-4 whitespace-nowrap">{treat.each}</td>
+                    <td className="p-2 sm:p-4 whitespace-nowrap">{treat.half}</td>
+                    <td className="p-2 sm:p-4 whitespace-nowrap">{treat.dozen}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+          <section aria-labelledby="party-packages">
+            <h2 id="party-packages" className="font-serif text-3xl text-espresso mb-3">Party packages</h2>
+            <p className="text-espresso/75 mb-5">Each package includes a coordinated color palette, basic drizzle, standard sprinkles and one or two simple design elements.</p>
+            <div className="grid gap-4 md:grid-cols-3">
+              {packages.map(item => (
+                <article key={item.name} className="border border-espresso/15 bg-cream-light p-5">
+                  <h3 className="font-serif text-2xl text-espresso">{item.name}</h3>
+                  <p className="my-2 font-medium text-espresso">{item.price} · {item.count} treats</p>
+                  <p className="text-sm leading-relaxed text-espresso/75">{item.description}</p>
+                </article>
+              ))}
+            </div>
+          </section>
+          <section aria-labelledby="boxes-and-trays">
+            <h2 id="boxes-and-trays" className="font-serif text-3xl text-espresso mb-4">Boxes &amp; trays</h2>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {boxes.map(item => (
+                <article key={item.name} className="border border-espresso/15 bg-cream-light p-5">
+                  <h3 className="font-serif text-2xl text-espresso">{item.name}</h3>
+                  <p className="my-2 font-medium text-espresso">{item.price}</p>
+                  <p className="text-sm leading-relaxed text-espresso/75">{item.description}</p>
+                </article>
+              ))}
+            </div>
+          </section>
+          <section aria-labelledby="customization">
+            <h2 id="customization" className="font-serif text-3xl text-espresso mb-4">Wrapping &amp; customization</h2>
+            <dl className="divide-y divide-espresso/15 bg-cream-light">
+              {upgrades.map(item => (
+                <div key={item.name} className="p-4 sm:p-5">
+                  <dt className="flex flex-wrap justify-between gap-x-4 gap-y-1 font-medium text-espresso">
+                    <span>{item.name}</span><span>{item.price}</span>
+                  </dt>
+                  <dd className="mt-1 text-sm text-espresso/75">{item.description}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+          <section aria-labelledby="ordering-and-pickup">
+            <h2 id="ordering-and-pickup" className="font-serif text-3xl text-espresso mb-3">Ordering &amp; pickup</h2>
+            <p className="text-espresso/75 leading-relaxed">
+              Two weeks’ notice is recommended. A 50% deposit reserves your order.
+              The balance is due at pickup in St. Johns, FL 32259. Prices are subject to change.
+            </p>
+          </section>
         </div>
       </section>
 

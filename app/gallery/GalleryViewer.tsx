@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 
-type GalleryPhoto = { src: string; alt: string; label: string };
+type GalleryPhoto = { src: string; alt: string; label: string; width?: number; height?: number };
 
 export default function GalleryViewer({ photos }: { photos: GalleryPhoto[] }) {
   const [active, setActive] = useState<number | null>(null);
@@ -49,7 +49,7 @@ export default function GalleryViewer({ photos }: { photos: GalleryPhoto[] }) {
             onClick={event => open(index, event.currentTarget)}
             className="group relative block w-full cursor-zoom-in break-inside-avoid overflow-hidden bg-cream-dark text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-espresso"
           >
-            <Image src={image.src} alt={image.alt} width={600} height={600}
+            <Image src={image.src} alt={image.alt} width={image.width ?? 600} height={image.height ?? 600}
               sizes="(min-width: 1024px) 24vw, (min-width: 768px) 33vw, 50vw"
               className="block h-auto w-full motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-105" />
             <span aria-hidden="true" className="absolute right-2 top-2 grid h-8 w-8 place-items-center rounded-full bg-black/70 text-lg leading-none text-white">+</span>
