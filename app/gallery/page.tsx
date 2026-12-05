@@ -8,6 +8,15 @@ export const metadata: Metadata = {
 };
 
 const galleryImages = [
+  { src: '/images/photo-4930.webp', label: "Wrapped Christmas Treats", alt: "Individually wrapped green and white Christmas treats arranged on a white tray", width: 1206, height: 1552 },
+  { src: '/images/photo-4927.webp', label: "Lemon-Themed Treats", alt: "White chocolate treats with yellow lemon details and floral accents", width: 1206, height: 1588 },
+  { src: '/images/photo-4934.webp', label: "Branded Treat Assortment", alt: "Chocolate chip cookies and chocolate-dipped treats with printed logos and ribbons", width: 1206, height: 1575 },
+  { src: '/images/photo-4929.webp', label: "Pink Celebration Treats", alt: "Pink ribbon treats, decorated pretzels and pastel sweets on a wooden board", width: 1206, height: 1598 },
+  { src: '/images/photo-4932.webp', label: "Cookies & Pretzel Gift Box", alt: "Chocolate chip cookies beside chocolate-covered pretzel twists in a gift box", width: 1206, height: 1585 },
+  { src: '/images/photo-4928.webp', label: "FSU-Themed Treats", alt: "Garnet and white treats with gold FSU lettering", width: 1206, height: 896 },
+  { src: '/images/photo-4933.webp', label: "Chocolate-Covered Pretzel Twists", alt: "Chocolate-covered pretzel twists with red, white and blue drizzle", width: 1206, height: 1595 },
+  { src: '/images/photo-4931.webp', label: "Holiday Favor Tray", alt: "Individually wrapped green and white holiday treats with red ribbons", width: 1206, height: 1557 },
+  { src: '/images/photo-4935.webp', label: "Logo Treats & Cookies", alt: "Overhead view of branded chocolate treats and chocolate chip cookies on a wooden tray", width: 1206, height: 1582 },
   { src: '/images/edible-image-cakesicles.jpg', alt: 'Pink floral cakesicles with personalized edible image photo frames', label: 'Personalized Photo Cakesicles' },
   { src: '/images/graduation-rk-pops.jpg', alt: 'Graduation rice krispy treat pops with edible images and ribbons', label: 'Graduation Rice Krispy Treats' },
   { src: '/images/floral-oreos.jpg', alt: 'Floral design dipped Oreos with edible flower images', label: 'Floral Oreos' },

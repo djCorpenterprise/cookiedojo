@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { boxes, packages, treats, upgrades as catalogUpgrades } from '@/lib/pricing';
 
 type ItemSelection = {
   name: string;
@@ -9,14 +10,11 @@ type ItemSelection = {
 };
 
 const MENU_ITEMS = [
-  'Dipped Pretzel Rods',
-  'Dipped Oreo Cookies',
-  'Dipped Rice Crispy Treats',
-  "Baker's Choice Variety Box",
-  'Chocolate-Dipped Strawberries',
-  'Coconut Macaroons',
-  'Candy Sushi Tray — Standard',
-  'Candy Sushi Tray — Deluxe',
+  ...treats.map(item => item.name),
+  ...packages.map(item => `${item.name} party package`),
+  boxes[0].name,
+  'Candy sushi tray: standard',
+  'Candy sushi tray: deluxe',
   'Custom / Other',
 ];
 
@@ -34,14 +32,7 @@ const EVENT_TYPES = [
   'Other',
 ];
 
-const UPGRADES = [
-  'Individually wrapped (+$6 per dozen)',
-  'Premium gift box / themed packaging (+$8–$15)',
-  'Custom colors or theme work (+$10–$20)',
-  'Edible image / logo work (+$12 and up)',
-  'Rush order (+$20–$35)',
-  'Personalized thank-you cards (included for corporate)',
-];
+const UPGRADES = catalogUpgrades.map(item => `${item.name} (${item.price})`);
 
 export default function QuoteForm() {
   const [items, setItems] = useState<ItemSelection[]>([
@@ -78,7 +69,8 @@ export default function QuoteForm() {
     setStatus('idle');
     setErrorMessage('');
 
-    const formData = new FormData(e.currentTarget);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
     const payload = {
       name: formData.get('name'),
       email: formData.get('email'),
@@ -107,7 +99,7 @@ export default function QuoteForm() {
       }
 
       setStatus('success');
-      (e.target as HTMLFormElement).reset();
+      form.reset();
       setItems([{ name: '', quantity: '', notes: '' }]);
       setUpgrades([]);
     } catch (err) {
@@ -346,10 +338,8 @@ export default function QuoteForm() {
           Before You Submit
         </p>
         <p>
-          By submitting this request, you understand that all orders require
-          payment in advance via Stripe invoice and are not confirmed until
-          paid. A <strong>10-day minimum lead time</strong> applies to custom
-          and large orders. Corporate and event orders have a{' '}
+          A <strong>50% deposit</strong> reserves your order, with the balance
+          due at pickup. Two weeks’ notice is recommended. Corporate and event orders have a{' '}
           <strong>2 dozen minimum</strong>.
         </p>
       </div>
