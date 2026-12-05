@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import Image from 'next/image';
+import GalleryViewer from './GalleryViewer';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -37,17 +37,7 @@ export default function GalleryPage() {
 
       <section className="bg-cream py-16 md:py-20">
         <div className="max-w-content mx-auto px-6 md:px-10">
-          <div className="columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4">
-            {galleryImages.map((img, i) => (
-              <div key={i} className="group relative break-inside-avoid overflow-hidden bg-cream-dark">
-                <Image src={img.src} alt={img.alt} width={600} height={600} className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" />
-                <div className="absolute inset-0 bg-espresso/0 group-hover:bg-espresso/30 transition-colors duration-300" />
-                <div className="absolute bottom-0 left-0 right-0 p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                  <p className="text-cream-light text-xs font-medium tracking-wide">{img.label}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <GalleryViewer photos={galleryImages} />
         </div>
       </section>
 
