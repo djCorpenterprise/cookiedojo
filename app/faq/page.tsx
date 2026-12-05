@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: 'How does pickup work?',
-    a: 'Cookie Dojo offers local pickup by appointment in St. Johns County, FL 32259. Once your order is confirmed, we will coordinate a pickup date and time that works for you.',
+    a: 'Cookie Dojo offers local pickup by appointment in St. Johns County, FL 32259. Once your order is confirmed, we will coordinate a pickup date and time. Any exception must be confirmed in your written quote.',
   },
   {
     q: 'Do you offer corporate gifting?',

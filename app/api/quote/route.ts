@@ -15,8 +15,6 @@ type QuotePayload = {
   phone: string;
   eventDate: string;
   eventType: string;
-  fulfillment: string;
-  deliveryAddress?: string;
   theme?: string;
   notes?: string;
   referral?: string;
@@ -129,8 +127,8 @@ function buildAdminEmail(data: QuotePayload): string {
       <table style="width: 100%; font-family: Arial, sans-serif; font-size: 14px;">
         <tr><td style="padding: 6px 0; width: 130px; color: #7A6B55;"><strong>Date Needed:</strong></td><td>${escapeHtml(data.eventDate)}</td></tr>
         <tr><td style="padding: 6px 0; color: #7A6B55;"><strong>Event Type:</strong></td><td>${escapeHtml(data.eventType || '—')}</td></tr>
-        <tr><td style="padding: 6px 0; color: #7A6B55;"><strong>Fulfillment:</strong></td><td>${escapeHtml(data.fulfillment || '—')}</td></tr>
-        ${data.deliveryAddress ? `<tr><td style="padding: 6px 0; color: #7A6B55;"><strong>Delivery Address:</strong></td><td>${escapeHtml(data.deliveryAddress)}</td></tr>` : ''}
+        <tr><td style="padding: 6px 0; color: #7A6B55;"><strong>Fulfillment:</strong></td><td>Pickup by appointment</td></tr>
+
       </table>
 
       <h2 style="font-size: 16px; color: #7A8F5A; letter-spacing: 0.15em; text-transform: uppercase; margin: 30px 0 12px;">Items Requested</h2>
@@ -189,7 +187,7 @@ function buildCustomerEmail(data: QuotePayload): string {
       <div style="background: #F5EFE0; border-left: 3px solid #7A8F5A; padding: 20px; margin: 30px 0; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.6;">
         <p style="margin: 0 0 10px; font-weight: 600; color: #3D2817;">A quick reminder:</p>
         <p style="margin: 0;">
-          A 50% deposit reserves your order. The balance is due at pickup in St. Johns. Two weeks’ notice is recommended.
+          A 50% deposit reserves your order. The balance is due at pickup in St. Johns unless your written quote says otherwise. Two weeks’ notice is recommended.
         </p>
       </div>
 
