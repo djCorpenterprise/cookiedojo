@@ -77,8 +77,6 @@ export default function QuoteForm() {
       phone: formData.get('phone'),
       eventDate: formData.get('eventDate'),
       eventType: formData.get('eventType'),
-      fulfillment: formData.get('fulfillment'),
-      deliveryAddress: formData.get('deliveryAddress'),
       theme: formData.get('theme'),
       notes: formData.get('notes'),
       referral: formData.get('referral'),
@@ -180,36 +178,12 @@ export default function QuoteForm() {
             options={EVENT_TYPES}
             required
           />
-          <div className="md:col-span-2">
-            <label className="form-label">Fulfillment</label>
-            <div className="grid grid-cols-2 gap-3">
-              <label className="flex items-center gap-3 p-4 bg-white border border-espresso/20 cursor-pointer hover:border-sage has-[:checked]:border-sage has-[:checked]:bg-sage/5 transition-colors">
-                <input
-                  type="radio"
-                  name="fulfillment"
-                  value="Delivery"
-                  defaultChecked
-                  className="accent-sage"
-                />
-                <span>Delivery (within 25 mi)</span>
-              </label>
-              <label className="flex items-center gap-3 p-4 bg-white border border-espresso/20 cursor-pointer hover:border-sage has-[:checked]:border-sage has-[:checked]:bg-sage/5 transition-colors">
-                <input
-                  type="radio"
-                  name="fulfillment"
-                  value="Pickup"
-                  className="accent-sage"
-                />
-                <span>Pickup</span>
-              </label>
-            </div>
-          </div>
-          <div className="md:col-span-2">
-            <Field
-              label="Delivery Address (if applicable)"
-              name="deliveryAddress"
-              hint="Street, City, ZIP — helps us calculate delivery fee"
-            />
+          <div className="md:col-span-2 bg-cream-light border border-espresso/15 p-4">
+            <p className="font-medium text-espresso">Pickup by appointment</p>
+            <p className="mt-1 text-sm text-espresso/75">
+              Orders are picked up in St. Johns, FL. If you need an exception,
+              mention it in the notes below. It isn’t confirmed unless it’s listed in your written quote.
+            </p>
           </div>
         </div>
       </fieldset>
@@ -339,7 +313,7 @@ export default function QuoteForm() {
         </p>
         <p>
           A <strong>50% deposit</strong> reserves your order, with the balance
-          due at pickup. Two weeks’ notice is recommended. Corporate and event orders have a{' '}
+          due at pickup unless your written quote says otherwise. Two weeks’ notice is recommended. Corporate and event orders have a{' '}
           <strong>2 dozen minimum</strong>.
         </p>
       </div>
