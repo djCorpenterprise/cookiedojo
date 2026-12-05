@@ -69,7 +69,8 @@ export default function QuoteForm() {
     setStatus('idle');
     setErrorMessage('');
 
-    const formData = new FormData(e.currentTarget);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
     const payload = {
       name: formData.get('name'),
       email: formData.get('email'),
@@ -98,7 +99,7 @@ export default function QuoteForm() {
       }
 
       setStatus('success');
-      (e.target as HTMLFormElement).reset();
+      form.reset();
       setItems([{ name: '', quantity: '', notes: '' }]);
       setUpgrades([]);
     } catch (err) {
@@ -337,10 +338,8 @@ export default function QuoteForm() {
           Before You Submit
         </p>
         <p>
-          By submitting this request, you understand that all orders require
-          payment in advance via Stripe invoice and are not confirmed until
-          paid. A <strong>10-day minimum lead time</strong> applies to custom
-          and large orders. Corporate and event orders have a{' '}
+          A <strong>50% deposit</strong> reserves your order, with the balance
+          due at pickup. Two weeks’ notice is recommended. Corporate and event orders have a{' '}
           <strong>2 dozen minimum</strong>.
         </p>
       </div>

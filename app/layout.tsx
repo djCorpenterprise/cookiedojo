@@ -17,6 +17,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  icons: { icon: { url: '/favicon.png', type: 'image/png', sizes: '96x96' } },
   title: 'Cookie Dojo | Boutique Custom Treats — St. Johns County, FL',
   description:
     'Cookie Dojo creates boutique handcrafted treats in St. Johns County, FL 32259. Custom edible image treats, cakesicles, dipped Oreos, rice crispy treats, candy sushi, and corporate gifting. Local pickup available by appointment.',

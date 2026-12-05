@@ -89,6 +89,23 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="bg-cream-light py-14 md:py-20" aria-labelledby="farmhouse-feature">
+        <div className="max-w-content mx-auto grid items-center gap-8 px-6 md:grid-cols-2 md:px-10 lg:gap-14">
+          <div className="relative aspect-[5/4] overflow-hidden rounded-lg bg-cream-dark">
+            <Image src="/images/photo-4932.webp" alt="Farmhouse chocolate chunk cookies beside decorated pretzel twists" fill sizes="(min-width: 768px) 48vw, 100vw" className="object-cover object-top" />
+          </div>
+          <div>
+            <p className="eyebrow mb-3">From the Dojo</p>
+            <h2 id="farmhouse-feature" className="font-serif text-4xl leading-tight text-espresso">Inside the Farmhouse Cookie</h2>
+            <p className="mt-4 max-w-lg leading-relaxed text-espresso/80">Brown butter, Italian flour, and three kinds of chocolate. See what goes into each batch of our Farmhouse Triple Chocolate Chunk Cookies.</p>
+            <div className="mt-6 flex flex-wrap gap-4">
+              <Link href="/farmhouse-cookie" className="btn-primary">Read the Cookie Story</Link>
+              <Link href="/menu#a-la-carte" className="btn-secondary">See Pricing</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FEATURED COLLECTIONS */}
       <section className="bg-cream-light py-20 md:py-28">
         <div className="max-w-content mx-auto px-6 md:px-10">
@@ -113,9 +130,9 @@ export default function HomePage() {
               href="/corporate"
             />
             <CollectionCard
-              image="/images/floral-oreos.jpg"
-              alt="Floral design dipped Oreos with edible flower images"
-              title="Floral Collection"
+              image="/images/photo-4927.webp"
+              alt="White chocolate treats with yellow lemon and floral details"
+              title="Lemon &amp; Floral Treats"
               href="/gallery"
             />
             <CollectionCard

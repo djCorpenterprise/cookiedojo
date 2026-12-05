@@ -65,14 +65,23 @@ export async function POST(req: Request) {
     }
 
     // Send confirmation to customer
-    await resend.emails.send({
-      from: `Cookie Dojo <${fromEmail}>`,
-      to: [body.email],
-      subject: 'We received your quote request — Cookie Dojo',
-      html: buildCustomerEmail(body),
-    });
+    let confirmationSent = false;
+    try {
+      const confirmation = await resend.emails.send({
+        from: `Cookie Dojo <${fromEmail}>`,
+        to: [body.email],
+        subject: 'We received your quote request — Cookie Dojo',
+        html: buildCustomerEmail(body),
+      });
+      confirmationSent = !confirmation.error;
+      if (!confirmationSent) console.warn('Quote customer confirmation was not accepted.');
+    } catch {
+      console.warn('Quote customer confirmation was not sent.');
+    }
 
-    return NextResponse.json({ success: true });
+    // The bakery already has the request. Don’t tell the customer to resubmit
+    // if only their confirmation email failed.
+    return NextResponse.json({ success: true, confirmationSent });
   } catch (err) {
     console.error('Quote submission error:', err);
     return NextResponse.json(
@@ -180,7 +189,7 @@ function buildCustomerEmail(data: QuotePayload): string {
       <div style="background: #F5EFE0; border-left: 3px solid #7A8F5A; padding: 20px; margin: 30px 0; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.6;">
         <p style="margin: 0 0 10px; font-weight: 600; color: #3D2817;">A quick reminder:</p>
         <p style="margin: 0;">
-          Orders require full payment in advance via Stripe invoice, and are not confirmed until paid. A 10-day minimum lead time applies to custom and large orders.
+          A 50% deposit reserves your order. The balance is due at pickup in St. Johns. Two weeks’ notice is recommended.
         </p>
       </div>
 

@@ -44,7 +44,9 @@ export default function MenuPage() {
               <tbody>
                 {treats.map(treat => (
                   <tr key={treat.name} className="border-b border-espresso/15">
-                    <th scope="row" className="p-2 sm:p-4 text-left font-medium">{treat.name}</th>
+                    <th scope="row" className="p-2 sm:p-4 text-left font-medium">{treat.name === treats[0].name ? (
+                      <Link href="/farmhouse-cookie" className="underline underline-offset-4">{treat.name}</Link>
+                    ) : treat.name}</th>
                     <td className="p-2 sm:p-4 whitespace-nowrap">{treat.each}</td>
                     <td className="p-2 sm:p-4 whitespace-nowrap">{treat.half}</td>
                     <td className="p-2 sm:p-4 whitespace-nowrap">{treat.dozen}</td>
